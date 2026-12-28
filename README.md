@@ -33,7 +33,9 @@ Deploy the generated `out/` directory to a static host.
 
 ## Media note
 
-The source archive also contains audio clips and original image assets. Those binary media files are not part of this initial source upload; add the original `public/audio/` and `public/images/` directories from the supplied project archive before publishing the final production build. The letter-practice component expects `/audio/letter-a.mp3` through `/audio/letter-d.mp3`.
+Site photos live in `public/images/` as WebP. Section photos have a 1600px file and an `-800` version for small screens; gallery photos are in `public/images/gallery/` and are listed in `components/Photos.tsx`.
+
+The audio clips are not in this repository. Add the original `public/audio/` directory before publishing: the letter-practice component expects `/audio/letter-a.mp3` through `/audio/letter-d.mp3`.
 
 ## Commerce and launch checklist
 
